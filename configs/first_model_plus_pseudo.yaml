@@ -1,0 +1,8 @@
+path: datasets/first_model_plus_pseudo
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: left_turn_light_on
+  1: right_turn_light_on

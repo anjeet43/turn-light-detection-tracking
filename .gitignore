@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+.venv/
+.matplotlib/
+
+# Large/generated project artifacts
+datasets/
+runs/
+test_videos/
+outputs/
+
+# Local model downloads/checkpoints. Keep curated final weights under models/.
+*.pt
+!models/*.pt
+
+# Editor/local files
+.idea/
+.vscode/
+*.log

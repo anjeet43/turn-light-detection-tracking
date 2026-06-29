@@ -1,0 +1,19 @@
+# Edit these paths after downloading/preparing your dataset.
+# Expected YOLO layout:
+# datasets/night_tail_light/
+#   images/train/*.jpg
+#   images/val/*.jpg
+#   images/test/*.jpg
+#   labels/train/*.txt
+#   labels/val/*.txt
+#   labels/test/*.txt
+path: datasets/night_tail_light
+train: images/train
+val: images/val
+test: images/test
+
+# Professor-scoped task: detect only visible left and right turn lights.
+# Do not label brake, running, normal tail light, or vehicle boxes for this baseline.
+names:
+  0: left_turn_light_on
+  1: right_turn_light_on

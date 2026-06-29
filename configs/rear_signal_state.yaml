@@ -1,0 +1,13 @@
+# Four-class rear signal-state detection.
+# This dataset is meant for whole rear-vehicle/rear-light-region state boxes,
+# not tiny lamp-only boxes.
+path: datasets/rear_signal_state_4class
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: left_turn_light_on
+  1: right_turn_light_on
+  2: both_or_hazard
+  3: no_turn_signal

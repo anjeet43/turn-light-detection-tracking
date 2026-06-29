@@ -1,0 +1,12 @@
+# More balanced four-class rear signal-state detection.
+# Use this before the larger dataset if the model overpredicts no_turn_signal.
+path: datasets/rear_signal_state_4class_balanced
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: left_turn_light_on
+  1: right_turn_light_on
+  2: both_or_hazard
+  3: no_turn_signal
